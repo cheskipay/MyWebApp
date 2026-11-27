@@ -1,0 +1,61 @@
+﻿@page
+@model MyApp.Namespace.Student2Model
+@{
+    ViewData["Title"] = "Student 2";
+}
+
+<div class="student2-mcr mt-4">
+    <!-- Top Album Header Banner -->
+    <div class="text-center mb-4 pb-2" style="border-bottom: 2px solid #111111;">
+        <h3 class="mcr-title m-0" style="letter-spacing: 4px;">THE BLACK PARADE</h3>
+        <small class="text-uppercase fw-bold" style="letter-spacing: 2px;">Member Dossier // Tracklist</small>
+    </div>
+
+    <div class="row">
+        <!-- LEFT COLUMN: Artwork + Setlist -->
+        <div class="col-md-4">
+            <div class="text-center mb-3">
+                <!-- Make sure your file name in wwwroot/images matches below! -->
+                <img src="~/images/black-parade.jpg" alt="The Black Parade" class="mcr-artwork" />
+            </div>
+
+            <div class="mcr-track">
+                <div class="mcr-label">01 // SCHOOL</div>
+                <div class="fw-semibold">POLITEKNIKONG UNIBERSIDAD NG PILIPINAS</div>
+            </div>
+
+            <div class="mcr-track">
+                <div class="mcr-label">02 // PROGRAM</div>
+                <div class="fw-semibold">BATSILYER SA AGHAM SA AGHAM PANGKOMPYUTER</div>
+            </div>
+
+            <div class="mcr-track">
+                <div class="mcr-label">03 // YEAR LEVEL</div>
+                <div class="fw-semibold">2ND YEAR</div>
+            </div>
+
+            <div class="mcr-track">
+                <div class="mcr-label">04 // SCHOOL YEAR</div>
+                <div class="fw-semibold">2026-2027</div>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Member Dossier -->
+        <div class="col-md-8">
+            <div class="mcr-card">
+                <div class="mcr-card-header">
+                    <h2 class="m-0 mcr-title">Chase Elijah P. Jocson</h2>
+                    <span class="badge bg-dark text-uppercase" style="letter-spacing: 1px;">Marching Band</span>
+                </div>
+
+                <p><strong>Age:</strong> 19 na Taong Gulang</p>
+                <p><strong>Address:</strong> Sta. Rosa, Laguna</p>
+
+                <hr style="border-top: 2px solid #111111; opacity: 1;" />
+
+                <h6 class="mcr-label mb-2">LINER NOTES / DESCRIPTION</h6>
+                <p class="fst-italic">"Ako ay isang emo na mag-aaral"</p>
+            </div>
+        </div>
+    </div>
+</div>
