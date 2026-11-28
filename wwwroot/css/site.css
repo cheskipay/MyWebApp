@@ -71,95 +71,104 @@ header, .navbar {
 }
 
 
-
-/*MY CHEMICAL ROMANCE
-
-
 /* =========================================
-   My Chemical Romance (Black Parade Cover)
-   Scoped ONLY to Student 2
+   Dark-ish Vibe Home Page
+   Scoped ONLY to Home
    ========================================= */
-body:has(.student2-mcr) {
-    background: radial-gradient(circle at center, #EAE8E3, #CFCBC2 85%);
+body:has(.home-dark-hero) {
+    background: radial-gradient(circle at center, #1E1E24 0%, #111115 100%);
+    color: #F4F4F6;
     min-height: 100vh;
 }
 
-body:has(.student2-mcr) .navbar {
-    background-color: #111111 !important;
-    border-bottom: 3px solid #000000 !important;
+body:has(.home-dark-hero) .navbar {
+    background-color: #0D0D10 !important;
+    border-bottom: 1px solid #2A2A32 !important;
 }
 
-body:has(.student2-mcr) .navbar-brand,
-body:has(.student2-mcr) .nav-link {
-    color: #F4F2ED !important;
+body:has(.home-dark-hero) .navbar-brand,
+body:has(.home-dark-hero) .nav-link {
+    color: #E4E4E7 !important;
 }
 
-body:has(.student2-mcr) .nav-link:hover {
-    color: #B91C1C !important;
+body:has(.home-dark-hero) .nav-link:hover {
+    color: #FFFFFF !important;
 }
 
-body:has(.student2-mcr) .footer {
-    color: #222222 !important;
-    border-top: 1px solid #99958C !important;
+body:has(.home-dark-hero) .footer {
+    color: #8E8E98 !important;
+    border-top: 1px solid #2A2A32 !important;
 }
 
-/* Main Off-White Album Sleeve Container */
-.student2-mcr {
-    background-color: #F5F3EE;
-    color: #111111;
-    padding: 32px;
-    border: 3px solid #111111;
-    box-shadow: 8px 8px 0px #111111; /* Bold graphic poster shadow */
+.home-dark-hero {
+    min-height: 75vh;
+    padding: 40px 20px;
 }
 
-/* Stark Ink-Black Dossier Card */
-.mcr-card {
-    background-color: #FFFFFF;
-    border: 2px solid #111111;
-    padding: 24px;
-    height: 100%;
+.home-dark-hero h1 {
+    background: linear-gradient(135deg, #FFFFFF 0%, #A1A1AA 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
 
-.mcr-card-header {
-    border-bottom: 3px solid #111111;
-    padding-bottom: 12px;
-    margin-bottom: 18px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+/* =========================================
+   Dark-ish Vibe Home Page + Rise Animation
+   Scoped ONLY to Home
+   ========================================= */
+body:has(.home-dark-hero) {
+    background: radial-gradient(circle at center, #1E1E24 0%, #111115 100%);
+    color: #F4F4F6;
+    min-height: 100vh;
 }
 
-.mcr-title {
-    font-family: Georgia, 'Times New Roman', serif;
-    color: #000000;
-    font-weight: 900;
-    letter-spacing: 2px;
-    text-transform: uppercase;
+body:has(.home-dark-hero) .navbar {
+    background-color: #0D0D10 !important;
+    border-bottom: 1px solid #2A2A32 !important;
 }
 
-/* Setlist / Tracklist Boxes */
-.mcr-track {
-    background-color: #E7E4DD;
-    border-left: 5px solid #111111;
-    border-bottom: 1px solid #C5C1B8;
-    padding: 10px 14px;
-    margin-bottom: 10px;
+body:has(.home-dark-hero) .navbar-brand,
+body:has(.home-dark-hero) .nav-link {
+    color: #E4E4E7 !important;
 }
 
-.mcr-label {
-    font-family: Georgia, 'Times New Roman', serif;
-    color: #8B0000; /* Subtle dark crimson accent */
-    font-weight: bold;
-    letter-spacing: 1.5px;
-    font-size: 0.75rem;
+body:has(.home-dark-hero) .nav-link:hover {
+    color: #FFFFFF !important;
 }
 
-/* Album Cover / Portrait Frame */
-.mcr-artwork {
-    width: 100%;
-    max-width: 190px;
-    border: 2px solid #111111;
-    box-shadow: 4px 4px 0px #111111;
-    background-color: #EAE8E3;
+body:has(.home-dark-hero) .footer {
+    color: #8E8E98 !important;
+    border-top: 1px solid #2A2A32 !important;
+}
+
+.home-dark-hero {
+    min-height: 75vh;
+    padding: 40px 20px;
+}
+
+.home-dark-hero h1 {
+    background: linear-gradient(135deg, #FFFFFF 0%, #A1A1AA 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@keyframes riseUp {
+    0% {
+        opacity: 0;
+        transform: translateY(45px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.rise-title {
+    opacity: 0;
+    animation: riseUp 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.rise-subtitle {
+    opacity: 0;
+    animation: riseUp 1s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards;
 }
 
