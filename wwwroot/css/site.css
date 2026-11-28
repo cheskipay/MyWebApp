@@ -70,6 +70,101 @@ header, .navbar {
     z-index: 1000;
 }
 
+/*MY CHEMICAL ROMANCE
+
+
+/* =========================================
+   My Chemical Romance (Black Parade Cover)
+   Sco  ped ONLY to Student 2
+   ========================================= */
+body:has(.student2-mcr) {
+    background: radial-gradient(circle at center, #EAE8E3, #CFCBC2 85%);
+    min-height: 100vh;
+}
+
+body:has(.student2-mcr) .navbar {
+    background-color: #111111 !important;
+    border-bottom: 3px solid #000000 !important;
+}
+
+body:has(.student2-mcr) .navbar-brand,
+body:has(.student2-mcr) .nav-link {
+    color: #F4F2ED !important;
+}
+
+body:has(.student2-mcr) .nav-link:hover {
+    color: #B91C1C !important;
+}
+
+body:has(.student2-mcr) .footer {
+    position: relative !important; /* Overrides ASP.NET's absolute bottom positioning */
+    color: #222222 !important;
+    border-top: 1px solid #99958C !important;
+    margin-top: 40px;
+}
+
+.student2-mcr {
+    background-color: #F5F3EE;
+    color: #111111;
+    padding: 32px;
+    border: 3px solid #111111;
+    box-shadow: 8px 8px 0px #111111;
+    margin-bottom: 40px; /* Adds breathing room above the footer */
+}
+
+
+/* Stark Ink-Black Dossier Card */
+.mcr-card {
+    background-color: #FFFFFF;
+    border: 2px solid #111111;
+    padding: 24px;
+    height: 100%;
+}
+
+.mcr-card-header {
+    border-bottom: 3px solid #111111;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mcr-title {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #000000;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Setlist / Tracklist Boxes */
+.mcr-track {
+    background-color: #E7E4DD;
+    border-left: 5px solid #111111;
+    border-bottom: 1px solid #C5C1B8;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+}
+
+.mcr-label {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #8B0000; /* Subtle dark crimson accent */
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    font-size: 0.75rem;
+}
+
+/* Album Cover / Portrait Frame */
+.mcr-artwork {
+    width: 100%;
+    max-width: 190px;
+    aspect-ratio: 1 / 1; 
+    object-fit: cover;   
+    border: 2px solid #111111;
+    box-shadow: 4px 4px 0px #111111;
+    background-color: #EAE8E3;
+}
 
 /* =========================================
    Dark-ish Vibe Home Page
