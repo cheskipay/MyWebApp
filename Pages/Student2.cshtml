@@ -1,0 +1,56 @@
+﻿@page
+@model MyApp.Namespace.Student2Model
+@{
+    ViewData["Title"] = "Student 2";
+}
+
+<div class="student2-mcr">
+    <!-- Header -->
+    <div class="text-center border-bottom border-dark border-2 pb-3 mb-4">
+        <h1 class="mcr-title mb-1">THE BLACK PARADE</h1>
+        <small class="fw-bold tracking-wider">MEMBER DOSSIER // TRACKLIST</small>
+    </div>
+
+    <!-- 2-Column Row -->
+    <div class="row g-4">
+        <!-- Left Column (Photo + School Info) -->
+        <div class="col-md-4">
+            <div class="text-center mb-3">
+                <img src="~/images/black-parade.jpg" alt="The Black Parade" class="mcr-artwork" />
+            </div>
+
+            <div class="mcr-track">
+                <div class="mcr-label">01 // SCHOOL</div>
+                <div class="fw-bold">POLITEKNIKONG UNIBERSIDAD NG PILIPINAS</div>
+            </div>
+
+            <div class="mcr-track">
+                <div class="mcr-label">02 // PROGRAM</div>
+                <div class="fw-bold">BATSILYER SA AGHAM SA AGHAM PANGKOMPYUTER</div>
+                <div class="mcr-track mt-2">
+                    <div class="mcr-label">03 // YEAR LEVEL</div>
+                    <div class="fw-bold">2ND YEAR</div>
+                </div>
+                <div class="mcr-track mb-0">
+                    <div class="mcr-label">04 // SCHOOL YEAR</div>
+                    <div class="fw-bold">2026-2027</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column (Dossier Card) -->
+        <div class="col-md-8">
+            <div class="mcr-card">
+                <div class="mcr-card-header">
+                    <h2 class="mcr-title mb-0">CHASE ELIJAH P. JOCSON</h2>
+                    <span class="badge bg-dark">MARCHING BAND</span>
+                </div>
+                <p><strong>Age:</strong> 19 na Taong Gulang</p>
+                <p><strong>Address:</strong> Sta. Rosa, Laguna</p>
+                <hr />
+                <div class="mcr-label">LINER NOTES / DESCRIPTION</div>
+                <p class="fst-italic">"Ako ay isang emo na mag-aaral"</p>
+            </div>
+        </div>
+    </div>
+</div>
